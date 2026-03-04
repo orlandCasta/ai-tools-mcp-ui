@@ -9,6 +9,7 @@ import Tickets      from './pages/Tickets/Tickets'
 import CreateTicket from './pages/CreateTicket/CreateTicket'
 import TicketDetail from './pages/TicketDetail/TicketDetail'
 import Profile      from './pages/Profile/Profile'
+import Usuarios     from './pages/Usuarios/Usuarios'
 import { clearNotification } from './store/slices/uiSlice'
 import { CheckCircle2, AlertCircle, Info, X } from 'lucide-react'
 
@@ -66,6 +67,7 @@ function Layout() {
           <Route path="/tickets/:id" element={<TicketDetail />} />
           <Route path="/create"    element={<CreateTicket />} />
           <Route path="/profile"   element={<Profile      />} />
+          <Route path="/usuarios"  element={<Usuarios     />} />
           {/* Catch-all */}
           <Route path="*"          element={<Navigate to="/" replace />} />
         </Routes>

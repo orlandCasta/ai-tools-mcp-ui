@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom'
 import { useSelector } from 'react-redux'
 import {
-  LayoutDashboard, Ticket, ListChecks, Sparkles, Settings, ChevronLeft,
+  LayoutDashboard, Ticket, ListChecks, Sparkles, Settings, ChevronLeft, Users,
 } from 'lucide-react'
 
 const links = [
@@ -9,6 +9,7 @@ const links = [
   { to: '/tickets',   icon: ListChecks,      label: 'All Tickets'     },
   { to: '/create',    icon: Ticket,          label: 'Create Ticket'   },
   { to: '/ai',        icon: Sparkles,        label: 'AI Suggestions'  },
+  { to: '/usuarios',  icon: Users,           label: 'Usuarios'        },
   { to: '/settings',  icon: Settings,        label: 'Settings'        },
 ]
 

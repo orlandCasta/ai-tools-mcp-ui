@@ -152,18 +152,18 @@ export default function Navbar() {
                   {user?.role}
                 </span>
               </div>
-              {[
-                { icon: User,     label: 'Profile'  },
-                { icon: Settings, label: 'Settings' },
-              ].map(item => (
-                <button
-                  key={item.label}
-                  className="w-full flex items-center gap-2.5 px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors"
-                >
-                  <item.icon size={15} />
-                  {item.label}
-                </button>
-              ))}
+              <Link
+                to="/profile"
+                onClick={() => setDropOpen(false)}
+                className="flex items-center gap-2.5 px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors"
+              >
+                <User size={15} />
+                Profile
+              </Link>
+              <button className="w-full flex items-center gap-2.5 px-4 py-2.5 text-sm text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors">
+                <Settings size={15} />
+                Settings
+              </button>
               <div className="border-t border-slate-100 mt-1 pt-1">
                 <button className="w-full flex items-center gap-2.5 px-4 py-2.5 text-sm text-red-600 hover:bg-red-50 transition-colors">
                   <LogOut size={15} />
